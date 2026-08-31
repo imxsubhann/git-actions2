@@ -10,4 +10,4 @@ jobs:
 
   steps:
    - name: subhan
-     run: "checking this workflow works"
+     run: echo "checking this workflow works"
