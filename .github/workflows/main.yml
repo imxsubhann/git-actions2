@@ -2,10 +2,10 @@ name: Practice
 
 on:
  push:
-  branches: [main]
+  branches: [ main ]
 
 jobs:
- error:
+ Just-Practice:
   runs-on: ubuntu-latest
 
   steps:
