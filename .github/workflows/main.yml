@@ -1,0 +1,13 @@
+name: Practice Action
+
+on:
+ push:
+  branches: [main]
+
+jobs:
+ Practing:
+  runs-on: ubuntu-latest
+
+  steps:
+   - name: subhan
+     run: "checking this workflow works"
