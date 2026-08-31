@@ -1,4 +1,4 @@
-name: Practice Action
+name: Practice
 
 on:
  push:
